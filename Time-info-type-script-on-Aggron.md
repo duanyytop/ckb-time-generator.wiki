@@ -13,7 +13,7 @@
 
 ```
 {
-  codeHash: '0x234ad0fdf1cd271d421eb0f4b18b6b62f540bf8f0e858e234aa8656888dab8d1',
+  codeHash: '0x5f6a4cc2cd6369dbcf38ddfbc4323cf4695c2e8c20aed572b5db6adc2faf9d50',
   hashType: 'type',
   args: '0xe1a958a4c112af95a1220c6fee5f969972a3d8ce13fb7b3211f71abb5db1824102000000',
 }
